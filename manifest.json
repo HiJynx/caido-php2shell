@@ -1,0 +1,29 @@
+{
+  "$schema": "https://cdn.caido.io/assets/manifest-schema.json",
+  "id": "php2shell",
+  "name": "PHP2Shell Finder",
+  "version": "0.1.0",
+  "description": "Finds PHP code-execution sinks (LFI/RCE/upload/deserialization) and helps authorized testers generate proof-of-concept payloads to confirm the finding.",
+  "author": {
+    "name": "Security Team",
+    "email": "8540055+HiJynx@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "id": "php2shell-backend",
+      "kind": "backend",
+      "name": "PHP2Shell Backend",
+      "entrypoint": "backend/index.js"
+    },
+    {
+      "id": "php2shell-frontend",
+      "kind": "frontend",
+      "name": "PHP2Shell Finder",
+      "entrypoint": "frontend/script.js",
+      "style": "frontend/style.css",
+      "backend": {
+        "id": "php2shell-backend"
+      }
+    }
+  ]
+}

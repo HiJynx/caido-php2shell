@@ -1,0 +1,55 @@
+.p2s-root {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+}
+@media (max-width: 900px) {
+  .p2s-root { grid-template-columns: 1fr; }
+}
+.p2s-panel {
+  background: var(--c-bg-subtle, #1b1d23);
+  border: 1px solid var(--c-border, #2c2f36);
+  border-radius: 8px;
+  padding: 14px;
+  min-width: 0;
+}
+.p2s-panel h2 { margin: 0 0 10px; font-size: 15px; }
+.p2s-warn { color: #e0a33e; font-size: 12px; margin: 0 0 12px; }
+.p2s-btn {
+  background: var(--c-primary, #3b82f6);
+  color: #fff; border: 0; border-radius: 6px;
+  padding: 7px 14px; cursor: pointer; font-size: 13px; margin: 6px 0;
+}
+.p2s-btn:hover { filter: brightness(1.1); }
+.p2s-field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.p2s-field label { font-size: 12px; opacity: .8; }
+.p2s-input {
+  width: 100%; box-sizing: border-box;
+  background: var(--c-bg, #111317); color: inherit;
+  border: 1px solid var(--c-border, #2c2f36);
+  border-radius: 6px; padding: 7px 9px; font-size: 13px;
+}
+.p2s-check { display: flex; align-items: center; gap: 6px; font-size: 13px; margin: 8px 0; }
+.p2s-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.p2s-empty { opacity: .6; font-size: 13px; }
+.p2s-finding {
+  border-left: 3px solid #666; padding: 8px 10px;
+  background: var(--c-bg, #111317); border-radius: 0 6px 6px 0;
+}
+.p2s-finding.sev-high { border-left-color: #ef4444; }
+.p2s-finding.sev-medium { border-left-color: #f59e0b; }
+.p2s-finding.sev-low { border-left-color: #3b82f6; }
+.p2s-finding.sev-info { border-left-color: #6b7280; }
+.p2s-sev { font-size: 10px; font-weight: 700; opacity: .8; margin-right: 8px; }
+.p2s-title { font-size: 13px; font-weight: 600; }
+.p2s-meta { font-size: 11px; opacity: .65; margin: 4px 0; word-break: break-all; }
+.p2s-ev { font-size: 11px; display: block; opacity: .8; word-break: break-all; }
+.p2s-out {
+  background: var(--c-bg, #0d0f13); border: 1px solid var(--c-border, #2c2f36);
+  border-radius: 6px; padding: 10px; font-size: 12px;
+  white-space: pre-wrap; word-break: break-word; margin-top: 10px; min-height: 60px;
+}
